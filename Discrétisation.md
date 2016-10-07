@@ -1,4 +1,6 @@
-Dans la version 1.0 de Khartis, 3 méthodes de discrétisations sont disponibles. Chacune permet de découper la série statistique en groupes.
+> [Wiki](Home) ▸ **Discrétisation**
+
+Dans la version 1.0 de **Khartis**, 3 méthodes de discrétisations sont disponibles. Chacune permet de découper la série statistique en groupes.
 
 ####intervalles égaux
 >L'amplitude (min-max) de la série statistique est divisée par le nombre de classes souhaitées.   

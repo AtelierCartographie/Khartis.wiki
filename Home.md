@@ -2,6 +2,6 @@
 Projections paramétrables - géoréférencement automatique.   
 Un projet open source de [Sciences Po - Atelier de cartographie](http://www.sciencespo.fr/cartographie/)   
 
-#Ressources
+##Ressources
 * [Discrétisation](AtelierCartographie/Khartis/wiki/Discr%C3%A9tisation)
 * [FAQ](/AtelierCartographie/Khartis/wiki/FAQ)

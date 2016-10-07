@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ **FAQ**
+
 ####D'autres fonds de carte sont-ils disponibles ?
 
 >Oui ! Nous lançons Khartis avec le monde d'aujourd'hui (2016, par états) car l'Atelier de cartographie travaille depuis de nombreuses années à cette échelle. Cette échelle laisse toutefois la liberté de créer des cartes plus régionales grâce aux zoom et recadrage possibles avant l'exportation de l'image finale. Nous ajouterons d'autres fonds au fur et à mesure. Alors n’hésitez pas à nous faire des propositions !

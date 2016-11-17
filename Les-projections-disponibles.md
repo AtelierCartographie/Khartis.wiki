@@ -5,7 +5,7 @@ Khartis permet de choisir 9 projections parmi les plus utilisées. C’est un pa
 Le tableau ci-dessous liste les projections avec leurs notes.   
 
 | Name             | Note surface | Note distance | Note angle | Auteur                   | Année de création |
-|------------------|--------------|---------------|------------|--------------------------|-------------------|
+|:-----------------|:-------------|:--------------|:-----------|:-------------------------|:------------------|
 | Atlantis         | 3            | 1             | 0          | John Bartholomew         | 1948              |
 | Briesemeister    | 3            | 1             | 0          | William A. Briesemeister | 1953              |
 | Goode Homolosine | 3            | 1             | 0          | J. Paul Goode            | 1923              |

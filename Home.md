@@ -6,6 +6,7 @@ Un projet open source de [Sciences Po - Atelier de cartographie](http://www.scie
 * Comment créer une carte avec Khartis ? (à venir)
 
 ##Ressources
+* [Les projections disponibles](/AtelierCartographie/Khartis/wiki/Les-projections-disponibles)
 * [Discrétisation](/AtelierCartographie/Khartis/wiki/Discr%C3%A9tisation)
 * [FAQ](/AtelierCartographie/Khartis/wiki/FAQ)
 

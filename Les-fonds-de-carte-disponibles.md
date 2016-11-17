@@ -23,8 +23,7 @@ Khartis propose une série de fonds de carte à différentes échelles. Ils sont
     * révision des frontières selon [une carte](http://www.un.org/Depts/Cartographic/map/profile/world.pdf) de la section *Geospatial Information* des Nations Unies
 
     * ajouts de polygones carrés afin de compléter les petits États et territoires qui n’étaient pas représentés (notamment aux Caraïbes et dans le Pacifique).
-
-![image alt text](image_0.png)
+![petits États](https://raw.githubusercontent.com/AtelierCartographie/Khartis/master/public/assets/images/wiki/small-states.png)
 
 * Le dictionnaire est principalement une extraction de Natural Earth avec des compléments provenant de différentes sources (dans le but d’optimiser la reconnaissance automatique à l’import de données par l’utilisateur) :
 

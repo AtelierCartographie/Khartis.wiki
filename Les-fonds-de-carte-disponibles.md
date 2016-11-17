@@ -12,7 +12,7 @@ Khartis propose une série de fonds de carte à différentes échelles. Ils sont
 | Espagne    | provinces    | 2015 | [topojson](https://github.com/AtelierCartographie/Khartis/tree/master/public/data/map/ES-prov-2015)  | [csv](https://raw.githubusercontent.com/AtelierCartographie/Khartis/master/public/data/dictionary/csv/ES-dico-PROV-2015.csv)               |
 | Espagne    | communautés  | 2015 | [topojson](https://github.com/AtelierCartographie/Khartis/tree/master/public/data/map/ES-auto-2015)  | [csv](https://raw.githubusercontent.com/AtelierCartographie/Khartis/master/public/data/dictionary/csv/ES-dico-AUTO-2015.csv)               |
 | États-Unis | États        | 2015 | [topojson](https://github.com/AtelierCartographie/Khartis/tree/master/public/data/map/US-state-2015)  | [csv](https://raw.githubusercontent.com/AtelierCartographie/Khartis/master/public/data/dictionary/csv/US-dico-ST-2015.csv)               |
-
+À l’avenir d’autres fonds de carte seront intégrés à Khartis et vous pouvez aussi [nous faire des suggestions](http://www.sciencespo.fr/cartographie/khartis-nouvelles-fonctionnalites/).
 
 ## Sources
 

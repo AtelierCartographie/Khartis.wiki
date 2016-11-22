@@ -5,7 +5,7 @@ Nous allons réaliser cette carte du monde des émissions de CO2 en 2013.
 
 ## Récupérer les données
 
-Nous avons téléchargé les données au format csv depuis le site de la [Banque mondiale](http://databank.worldbank.org/data/reports.aspx?source=2&series=EN.ATM.CO2E.KT&country=) et vous pouvez [les récupérer directement ici](https://raw.githubusercontent.com/AtelierCartographie/Khartis/master/public/assets/images/wiki/CO2-emissions-2013-world-bank.csv).
+Nous avons téléchargé les données au format csv depuis le site de la [Banque mondiale](http://databank.worldbank.org/data/reports.aspx?source=2&series=EN.ATM.CO2E.KT&country=) et vous pouvez [les récupérer directement ici](https://raw.githubusercontent.com/AtelierCartographie/Khartis/master/public/assets/images/wiki/CO2-emissions-2013-world-bank.csv) (clic droit 'enregistrer le lien sous').
 
 ### Que contiennent les données ?
 

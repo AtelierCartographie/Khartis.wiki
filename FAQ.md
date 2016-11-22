@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **FAQ**
+> [Home](Home) ▸ **FAQ**
 
 ####D'autres fonds de carte sont-ils disponibles ?
 

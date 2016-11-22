@@ -1,3 +1,5 @@
+> [Home](Home) ▸ **exemples**
+
 Pour chaque fonds de carte disponible dans Khartis, un ou plusieurs jeux de données sont directement intégrés dans l’outil pour permettre à chacun de tester rapidement les possibilités qui sont offertes.
 
 ## Monde

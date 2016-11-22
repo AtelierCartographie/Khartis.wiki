@@ -1,12 +1,11 @@
 > [Home](Home) ▸ **Premiers pas avec Khartis (1)**   
 
 Nous allons réaliser cette carte du monde des émissions de CO2 en 2013.
-
 ![résultat tutoriel](/AtelierCartographie/Khartis/blob/master/public/assets/images/wiki/export_tuto-CO2.png)
 
 ## Récupérer les données
 
-Nous avons téléchargé les données au format csv depuis le site de la [Banque mondiale](http://databank.worldbank.org/data/reports.aspx?source=2&series=EN.ATM.CO2E.KT&country=) et vous pouvez [les récupérer directement ici](https://raw.githubusercontent.com/AtelierCartographie/Khartis/master/public/assets/images/wiki/CO2-emissions-2013-world-bank.csv).
+Nous avons téléchargé les données au format csv depuis le site de la [Banque mondiale](http://databank.worldbank.org/data/reports.aspx?source=2&series=EN.ATM.CO2E.KT&country=) et vous pouvez <a href="https://raw.githubusercontent.com/AtelierCartographie/Khartis/master/public/assets/images/wiki/CO2-emissions-2013-world-bank.csv" target="_blank">les récupérer directement ici</a>.
 
 ### Que contiennent les données ?
 

@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **Discrétisation**
+> [Home](Home) ▸ **Discrétisation**
 
 Dans la version 1.0 de **Khartis**, 3 méthodes de discrétisations sont disponibles. Chacune permet de découper la série statistique en groupes.
 

@@ -8,6 +8,7 @@ Un projet open source de [Sciences Po - Atelier de cartographie](http://www.scie
 ##Ressources
 * [Les fonds de carte disponibles](/AtelierCartographie/Khartis/wiki/Les-fonds-de-carte-disponibles)
 * [Les projections disponibles](/AtelierCartographie/Khartis/wiki/Les-projections-disponibles)
+* [Les sources des exemples à disposition](/AtelierCartographie/Khartis/wiki/Les-sources-des-exemples-à-disposition)
 * [Discrétisation](/AtelierCartographie/Khartis/wiki/Discr%C3%A9tisation)
 * [FAQ](/AtelierCartographie/Khartis/wiki/FAQ)
 

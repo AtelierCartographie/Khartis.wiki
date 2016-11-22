@@ -3,7 +3,7 @@ Projections paramétrables - géoréférencement automatique.
 Un projet open source de [Sciences Po - Atelier de cartographie](http://www.sciencespo.fr/cartographie/)   
 
 ##Tutoriels
-* Comment créer une carte avec Khartis ? (à venir)
+* [Premiers pas avec Khartis](/AtelierCartographie/Khartis/wiki/Premiers-pas-avec-Khartis-(1)#format-dexport)
 
 ##Ressources
 * [Les fonds de carte disponibles](/AtelierCartographie/Khartis/wiki/Les-fonds-de-carte-disponibles)

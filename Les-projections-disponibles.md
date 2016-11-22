@@ -1,3 +1,5 @@
+> [Home](Home) ▸ **Projections**
+
 ##À l’échelle du monde
 Khartis permet de choisir 9 projections parmi les plus utilisées. C’est un panorama représentatif de la variété des figurations de la Terre. Pour les distinguer et appréhender leurs différences une note (de 0 - pas bonne - à 3 - excellente -) est attribuée aux trois grandes propriétés de conservation possible : surface, distance, et angle.
 

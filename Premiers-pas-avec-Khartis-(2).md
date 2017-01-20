@@ -211,6 +211,7 @@ Pour modifier l’entête de légende, cliquez simplement sur le texte.
 Une fois la carte complétée avec ces éléments textuels assurant une bonne lecture de celle-ci, nous pouvons améliorer la mise en page avec trois paramètres :
 
 * les dimensions du document sont matérialisées en blanc et se distinguent du fond gris. Ce sont la largeur et la hauteur en pixels modifiables depuis le panneau de réglage à gauche.
+
 ![dimensions du document](/AtelierCartographie/Khartis/blob/master/public/assets/images/wiki/export-dimensions.png)
 
 * les marges de la carte matérialisées par un tireté bleu.

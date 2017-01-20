@@ -109,7 +109,7 @@ Ensuite, pour que Khartis puisse lire vos données, il est nécessaire d’assem
 </table>
 
 
-Pour ce tutoriel, vous pouvez aussi télécharger ce tableau [directement ici](/AtelierCartographie/Khartis/blob/master/public/assets/images/wiki/02-urbanisation-2015.csv).
+Pour ce tutoriel, vous pouvez aussi télécharger ce tableau [directement ici](https://raw.githubusercontent.com/AtelierCartographie/Khartis/master/public/assets/images/wiki/CO2-emissions-2013-world-bank.csv).
 
 ## Choisir le fond de carte
 

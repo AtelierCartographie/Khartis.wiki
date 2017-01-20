@@ -233,4 +233,5 @@ Khartis propose trois formats d’export :
 * svg (optimisé illustrator) : meilleure compatibilité avec le logiciel Adobe Illustrator.
 
 Ci-dessous un exemple de reprise du document sous un logiciel de dessin vectoriel.
+
 ![reprise document](/AtelierCartographie/Khartis/blob/master/public/assets/images/wiki/02_14-edit-urbanisation2015.png)

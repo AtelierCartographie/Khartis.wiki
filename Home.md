@@ -14,4 +14,11 @@ Un projet open source de [Sciences Po - Atelier de cartographie](http://www.scie
 * [FAQ](/AtelierCartographie/Khartis/wiki/FAQ)
 
 ##Définitions
-(à venir)
+* contraste
+* diagramme de fréquence
+* dictionnaire d'un fond de carte
+* discrétisation
+* fichier .csv
+* fichier .svg
+* lat/long (coordonnées géographiques)
+* projection cartographique

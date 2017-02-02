@@ -9,14 +9,17 @@
 
 ---
 
-## Contraste (à venir)
+## Contraste
+(à venir)
 
-## Diagramme de fréquence (à venir)
+## Diagramme de fréquence
+(à venir)
 
 ## Dictionnaire d'un fond de carte
 Le dictionnaire est un tableau répertoriant les entités géographiques qui sont associées à un fond de carte. Par exemple pour un fond de carte de la France par département, le dictionnaire contient la liste des 101 départements.
 
 Ce fichier est le pivot indispensable au géoréférencement de données fournies par l’utilisateur de Khartis. C’est à dire relier les données de l’utilisateur au dictionnaire et donc au fond de carte.
+![schéma dictionnaire](/AtelierCartographie/Khartis/blob/master/public/assets/images/wiki/dictionnaire.png)
 
 Pour que ce lien soit le plus transparent possible aux yeux de l’utilisateur, des variantes d’une même entité géographique sont inscrites dans le dictionnaire. Ses variantes proviennent de codes officiels internationaux et nationaux (ISO, NUTS, INSEE…) et de traductions.
 
@@ -33,6 +36,7 @@ Pour que ce lien soit le plus transparent possible aux yeux de l’utilisateur, 
 | FR232 | 76    | FR-76      | Seine-Maritime |
 
 ## Discrétisation
+(à venir)
 
 ## Fichier .csv
 Un fichier d’extension .csv, pour *comma-separated values*, est un fichier texte au format ouvert (non propriétaire). Chaque ligne de texte est une ligne du tableau et les virgules séparent les cellules du tableau.
@@ -58,11 +62,16 @@ Un fichier d’extension .svg, pour *Scalable Vector Graphic*, est un fichier di
 
 On l’oppose généralement au format matriciel ou raster qui ne peut être agrandi sans subir une perte de qualité d’image.
 
-**Format matriciel ou raster :**
+**Format matriciel ou raster :**   
+![raster](/AtelierCartographie/Khartis/blob/master/public/assets/images/wiki/svg-raster.png)
 
-**Format vectoriel :**
+**Format vectoriel :**   
+![vector](/AtelierCartographie/Khartis/blob/master/public/assets/images/wiki/svg-vector.png)
+
 ## lat/long (coordonnées géographiques)
 Les coordonnées géographiques permettent de localiser précisément un lieu sur la Terre à l’aide de deux valeurs d’angles appelées latitude et longitude. La valeur de chaque angle est défini par rapport à une référence appelé parallèle d’origine (l’équateur) pour la latitude et méridien d’origine (Greenwich) pour la longitude.
+
+![vector](/AtelierCartographie/Khartis/blob/master/public/assets/images/wiki/lat-long.png)
 
 La latitude indique le positionnement Nord-Sud d’un point sur Terre. Sa valeur est l’angle formé entre le plan de référence, l’équateur, et un point sur Terre. Elle s’étend de -90° au pôle Sud à 90° au pôle Nord. Le cercle qui relie tous les points de même latitude est parallèle au plan de l’équateur.
 
@@ -74,4 +83,7 @@ Prenons l’exemple de Johannesburg en Afrique du Sud dont la position est :
 +   26° 12′ 16″ Sud, 28° 2′ 44″ Est en degrés sexagésimaux
 +   -26.204444°, 28.045556° ou 26.204444° Sud, 28.045556° Est en degrés décimaux
 
+![vector](/AtelierCartographie/Khartis/blob/master/public/assets/images/wiki/lat-long-exemple.png)
+
 ## Projection cartographique
+(à venir)

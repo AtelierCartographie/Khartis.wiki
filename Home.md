@@ -13,12 +13,12 @@ Un projet open source de [Sciences Po - Atelier de cartographie](http://www.scie
 * [Discrétisation](/AtelierCartographie/Khartis/wiki/Discr%C3%A9tisation)
 * [FAQ](/AtelierCartographie/Khartis/wiki/FAQ)
 
-##[Définitions](/AtelierCartographie/Khartis/wiki/Défintions)
-* contraste
-* diagramme de fréquence
-* dictionnaire d'un fond de carte
-* discrétisation
-* fichier .csv
-* fichier .svg
-* lat/long (coordonnées géographiques)
-* projection cartographique
+##[Définitions](/AtelierCartographie/Khartis/wiki/Définitions)
+* [contraste](/AtelierCartographie/Khartis/wiki/Définitions#contraste) (à venir)
+* [diagramme de fréquence](/AtelierCartographie/Khartis/wiki/Définitions#diagramme-de-fr%C3%A9quence) (à venir)
+* [dictionnaire d'un fond de carte](/AtelierCartographie/Khartis/wiki/Définitions#dictionnaire-dun-fond-de-carte)
+* [discrétisation](/AtelierCartographie/Khartis/wiki/Définitions#discr%C3%A9tisation) (à venir)
+* [fichier .csv](/AtelierCartographie/Khartis/wiki/Définitions#fichier-csv)
+* [fichier .svg](/AtelierCartographie/Khartis/wiki/Définitions#fichier-svg)
+* [lat/long (coordonnées géographiques)](/AtelierCartographie/Khartis/wiki/Définitions#latlong-coordonn%C3%A9es-g%C3%A9ographiques)
+* [projection cartographique](/AtelierCartographie/Khartis/wiki/Définitions#projection-cartographique) (à venir)

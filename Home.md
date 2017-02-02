@@ -13,7 +13,7 @@ Un projet open source de [Sciences Po - Atelier de cartographie](http://www.scie
 * [Discrétisation](/AtelierCartographie/Khartis/wiki/Discr%C3%A9tisation)
 * [FAQ](/AtelierCartographie/Khartis/wiki/FAQ)
 
-##Définitions
+##[Définitions](/AtelierCartographie/Khartis/wiki/Défintions)
 * contraste
 * diagramme de fréquence
 * dictionnaire d'un fond de carte

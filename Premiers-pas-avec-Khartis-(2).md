@@ -1,6 +1,6 @@
 > [Home](Home) ▸ **Premiers pas avec Khartis (2)**   
 
-Nous allons réaliser cette carte sur l’urbanisation dans le monde. Cette carte a pour particularité de superposer deux variables et d’utiliser des coordonnées géographiques pour la représentation d’un nombre d’habitants par ville, en symboles proportionnels.
+Nous allons réaliser cette carte sur l’urbanisation dans le monde. Cette carte a pour particularité de superposer deux variables et d’utiliser des [coordonnées géographiques](/AtelierCartographie/Khartis/wiki/D%C3%A9finitions#latlong-coordonn%C3%A9es-g%C3%A9ographiques) pour la représentation d’un nombre d’habitants par ville, en symboles proportionnels.
 
 ![résultat tutoriel](/AtelierCartographie/Khartis/blob/master/public/assets/images/wiki/02_13-export_urbanisation2015.png)
 
@@ -34,13 +34,13 @@ Revenons sur Khartis et choisissons le fond de carte sur lequel nous allons trav
 
 ![Choix du fond de carte](/AtelierCartographie/Khartis/blob/master/public/assets/images/wiki/02_01-select-basemap.gif)
 
-Une fois sélectionné, une vignette du fond de carte s’affiche accompagné d’un aperçu du dictionnaire.
+Une fois sélectionné, une vignette du fond de carte s’affiche accompagné d’un aperçu du [dictionnaire](/AtelierCartographie/Khartis/wiki/D%C3%A9finitions#dictionnaire-dun-fond-de-carte).
 
 ## Importer les données
 
 Vous pouvez charger des données de trois manières différentes :
 
-* cliquer sur ‘Importer’ et sélectionner le fichier csv là où il est rangé
+* cliquer sur ‘Importer’ et sélectionner le [fichier csv](/AtelierCartographie/Khartis/wiki/D%C3%A9finitions#fichier-csv) là où il est rangé
 
 * glisser le fichier csv depuis son dossier directement dans le cadre
 
@@ -54,7 +54,7 @@ Pour cette fois nous utiliserons la troisième option, un simple copier-coller �
 
 Pour rappel, nous allons représenter deux variables. Celles-ci ne seront pas identifiées de la même manière par Khartis pour qu’elles puissent être représentées sur la carte.
 
-Pour la part des urbains, les pays seront reconnus grâce au code ISO ou bien aux noms des pays. Pour les agglomérations, Khartis utilisera la latitude et la longitude de chaque ville pour les représenter sur la carte.
+Pour la part des urbains, les pays seront reconnus grâce au code ISO ou bien aux noms des pays. Pour les agglomérations, Khartis utilisera [la latitude et la longitude](/AtelierCartographie/Khartis/wiki/D%C3%A9finitions#latlong-coordonn%C3%A9es-g%C3%A9ographiques) de chaque ville pour les représenter sur la carte.
 
 Nous allons tout d’abord ‘géoréférencer’ les données sur la part des urbain en sélectionnant comme référence géographique, la colonne ‘Country Code’, si Khartis ne l’a pas déjà fait pour vous.
 
@@ -84,7 +84,7 @@ Cette première variable représentée, nous pouvons ensuite passer à la second
 
 Géoréférencer les données
 
-Il s’agit maintenant de ‘géoréférencer’ cette deuxième variable à l’aide de coordonnées géographique. Pour cela, fermez le volet de réglage et revenez à la première étape en cliquant sur l’onglet ‘données’.
+Il s’agit maintenant de ‘géoréférencer’ cette deuxième variable à l’aide de [coordonnées géographique](/AtelierCartographie/Khartis/wiki/D%C3%A9finitions#latlong-coordonn%C3%A9es-g%C3%A9ographiques). Pour cela, fermez le volet de réglage et revenez à la première étape en cliquant sur l’onglet ‘données’.
 
 ![retour au géoréférencement](/AtelierCartographie/Khartis/blob/master/public/assets/images/wiki/02_06-back-data.gif)
 
@@ -145,7 +145,7 @@ Khartis propose trois formats d’export :
 
 * [png](https://fr.wikipedia.org/wiki/Portable_Network_Graphics) : format image. Adapté si on ne souhaite pas retoucher la carte.
 
-* [svg](https://fr.wikipedia.org/wiki/Scalable_Vector_Graphics) : format vectoriel. Adapté si on souhaite continuer à travailler la carte dans un logiciel de dessin.
+* [svg](/AtelierCartographie/Khartis/wiki/D%C3%A9finitions#fichier-svg) : format vectoriel. Adapté si on souhaite continuer à travailler la carte dans un logiciel de dessin.
 
 * svg (optimisé illustrator) : meilleure compatibilité avec le logiciel Adobe Illustrator.
 

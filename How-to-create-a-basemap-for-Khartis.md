@@ -1,7 +1,7 @@
 At the end, in order to work properly in Khartis, a basemap involve three type of files: a topojson for geometry, a json for dictionary and a js for config (parameters and projection).
 
 ## Tools suggested
-[QGIS](http://www.qgis.org/fr/site/), [Mapshaper](http://mapshaper.org/), [TopoJSON cli: geo2topo](https://github.com/topojson/topojson-server/blob/master/README.md#geo2topo)
+[Mapshaper](http://mapshaper.org/), [TopoJSON cli: geo2topo](https://github.com/topojson/topojson-server/blob/master/README.md#geo2topo), [QGIS](http://www.qgis.org/fr/site/)
 
 ## Geometry
 All the geometry needed are combine in one topojson. We call it layers and five types can be recognize, three are essentials (`centroid`, `line` and `poly`), two are optionals (`line-up` and `poly-down`).
@@ -19,7 +19,7 @@ This is the core layer of basemap, the other layers required can be derived from
 
 Steps and transformation process in mapshaper:
 
-+   Check if you have all your polygon with properties (with QGIS or mapshaper)
++   Check if you have all your polygon with properties (with QGIS or mapshaper) and if the projection is `WGS84`. Because reprojection are done on the fly in Khartis, all basemaps need to be in `WGS84`.
 +   Rename the main identifier as `ID`. With online console: `rename-fields ID=OLD-ID-NAME`
 +   Keep only the `ID` property. `filter-fields ID`
 +   Rename layer to `poly`. `rename-layers poly`

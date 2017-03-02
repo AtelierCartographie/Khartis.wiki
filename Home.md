@@ -24,4 +24,4 @@ Un projet open source de [Sciences Po - Atelier de cartographie](http://www.scie
 * [projection cartographique](/AtelierCartographie/Khartis/wiki/Définitions#projection-cartographique) (à venir)
 
 ## Contribution
-*   [Create a basemap for Khartis](/AtelierCartographie/Khartis/wiki/Définitions#projection-cartographique)
+*   [Create a basemap for Khartis](/AtelierCartographie/Khartis/wiki/Create-a-basemap-for-Khartis)

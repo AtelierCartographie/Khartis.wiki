@@ -1,4 +1,4 @@
-At the end to work properly in Khartis, a basemap involve three type of files: geometry (topojson), dictionary (json) and config (js).
+At the end, in order to work properly in Khartis, a basemap involve three type of files: a topojson for geometry, a json for dictionary and a js for config (parameters and projection).
 
 ## Tools suggested
 [QGIS](http://www.qgis.org/fr/site/), [Mapshaper](http://mapshaper.org/), [TopoJSON cli: geo2topo](https://github.com/topojson/topojson-server/blob/master/README.md#geo2topo)
@@ -28,7 +28,7 @@ Steps and transformation process in mapshaper:
 
 ### centroid
 +   Import in mapshaper your `poly` layer in geojson format.
-+   Create `centroid` layer with command-line: `points centroid`. Don't worry with properties, they are keep from polygons to points. Be Careful, automatic calculation of centroid is not always at the best position (e.g. point outside polygon). If so, export layer and edit it in QGIS.
++   Create `centroid` layer with command-line: `points centroid`. Don't worry with properties, they are keep from polygons to points. Be Careful, automatic calculation of centroid is not always the best positioning (e.g. point outside polygon). If so, export layer and edit it in QGIS to fix position.
 +   Rename layer to `centroid`. `rename-layers centroid`
 +   Export layer in geojson with mapshaper.
 
@@ -38,3 +38,12 @@ Steps and transformation process in mapshaper:
 +   Rename layer to `line`. `rename-layers line`
 +   Export layer in geojson with mapshaper.
 +   (If you need dash lines (e.g. disputed border), you will need an extra step in QGIS to create a new field in attribute data name `featurecla` and add value `Disputed` when it will be dashed.)
+
+### geojson to topojson
+Now that you have the three layers required in geojson format, you have to combine them in a unique topojson file that will reduce size of file.
+
+In older version of topojson
+`topojson -o [basemap-name].json -p -- centroid.json line.json poly.json`
+
+In the new topojson
+`geo2topo -q 1e4 centroid.json line-up.json line.json poly-down.json poly.json > [basemap-name].json

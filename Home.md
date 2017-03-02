@@ -22,3 +22,6 @@ Un projet open source de [Sciences Po - Atelier de cartographie](http://www.scie
 * [fichier .svg](/AtelierCartographie/Khartis/wiki/Définitions#fichier-svg)
 * [lat/long (coordonnées géographiques)](/AtelierCartographie/Khartis/wiki/Définitions#latlong-coordonn%C3%A9es-g%C3%A9ographiques)
 * [projection cartographique](/AtelierCartographie/Khartis/wiki/Définitions#projection-cartographique) (à venir)
+
+## Contribution
+*   [Create a basemap for Khartis](/AtelierCartographie/Khartis/wiki/Définitions#projection-cartographique)

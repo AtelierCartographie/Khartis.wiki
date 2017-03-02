@@ -13,3 +13,10 @@ All the geometry needed are combine in one topojson. We call it layers and five 
 | line       | yes      | line          | posible      | featurecla: "Disputed" | = dash line for disputed borders  |
 | poly       | yes      | polygon       | yes          | ID                     | standard identifier               |
 | poly-down  | no       | polygon       | no           |                        |                                   |
+
+### poly
+This is the core layer of basemap, the other layers required can be derived from it. Each polygon as an ID who is a standard identifier (from. Key idea is to have a result as light as possible: only keep essential properties and simplify geometry.
+
+Steps and transformation process:
+
++   Check

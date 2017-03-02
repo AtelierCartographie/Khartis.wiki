@@ -4,7 +4,7 @@ At the end to work properly in Khartis, a basemap involve three type of files: g
 [QGIS](http://www.qgis.org/fr/site/), [Mapshaper](http://mapshaper.org/), [TopoJSON cli: geo2topo](https://github.com/topojson/topojson-server/blob/master/README.md#geo2topo)
 
 ## Geometry
-All the geometry needed are combine in one topojson. We call it layers and five type can be recognize, three are essential (`centroid`, `line` and `poly`), two are optional (`line-up` and `poly-down`).
+All the geometry needed are combine in one topojson. We call it layers and five types can be recognize, three are essentials (`centroid`, `line` and `poly`), two are optionals (`line-up` and `poly-down`).
 
 | Layer name | Required | Geometry type | Properties ? | Properties name        | remarks                           |
 |------------|----------|---------------|--------------|------------------------|-----------------------------------|
@@ -15,8 +15,12 @@ All the geometry needed are combine in one topojson. We call it layers and five 
 | poly-down  | no       | polygon       | no           |                        |                                   |
 
 ### poly
-This is the core layer of basemap, the other layers required can be derived from it. Each polygon as an ID who is a standard identifier (from. Key idea is to have a result as light as possible: only keep essential properties and simplify geometry.
+This is the core layer of basemap, the other layers required can be derived from it. Each polygon as an ID who is a standard identifier (from National Geographic Institution or ISO code). Key idea is to have a result as light as possible: only keep essential properties and simplify geometry.
 
-Steps and transformation process:
+Steps and transformation process in mapshaper:
 
-+   Check
++   Check if you have all your polygon with properties (with QGIS or mapshaper)
++   Rename the main identifier as `ID`. With online console: `rename-fields ID=OLD-ID-NAME`
++   Keep only the `ID` property. `filter-fields ID`
++   Rename layer to `poly`. `rename-layers poly`
++   Export layer in geojson with mapshaper.

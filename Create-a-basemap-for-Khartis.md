@@ -42,8 +42,13 @@ Steps and transformation process in mapshaper:
 ### geojson to topojson
 Now that you have the three layers required in geojson format, you have to combine them in a unique topojson file that will reduce size of file.
 
-In older version of topojson
+In older version of topojson:   
 `topojson -o [basemap-name].json -p -- centroid.json line.json poly.json`
 
-In the new topojson
-`geo2topo -q 1e4 centroid.json line-up.json line.json poly-down.json poly.json > [basemap-name].json
+In the new topojson:   
+`geo2topo -q 1e4 centroid.json line-up.json line.json poly-down.json poly.json > [basemap-name].json`
+
+## dictionary
+
+
+## config file (parameters and projection)

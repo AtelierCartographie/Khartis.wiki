@@ -34,4 +34,7 @@ Steps and transformation process in mapshaper:
 
 ### line
 +   Import again in mapshaper your `poly` layer in geojson format.
-+   Create the shared boundaries of 
++   Create shared boundaries between polygons. `innerlines`
++   Rename layer to `line`. `rename-layers line`
++   Export layer in geojson with mapshaper.
++   (If you need dash lines (e.g. disputed border), you will need an extra step in QGIS to create a new field in attribute data name `featurecla` and add value `Disputed` when it will be dashed.)

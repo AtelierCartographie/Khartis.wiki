@@ -52,6 +52,7 @@ In the new topojson:
 If you need a [composite projection](https://bl.ocks.org/mbostock/5545680) to bring closer polygons geographically distant, each part have to be in a separate topojson file, e.g. Alaska, Hawaii, Puerto-Rico, main USA part.
 
 ## dictionary
-
+WIP
 
 ## config file (parameters and projection)
+WIP

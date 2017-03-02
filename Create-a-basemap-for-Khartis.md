@@ -23,4 +23,15 @@ Steps and transformation process in mapshaper:
 +   Rename the main identifier as `ID`. With online console: `rename-fields ID=OLD-ID-NAME`
 +   Keep only the `ID` property. `filter-fields ID`
 +   Rename layer to `poly`. `rename-layers poly`
++   If needed, simplify geometry with one of the three method available. Be Careful of smalls polygons with a unique ID who can disappear. The idea is to keep the general aspect of each polygon while reducing a lot the points.
 +   Export layer in geojson with mapshaper.
+
+### centroid
++   Import in mapshaper your `poly` layer in geojson format.
++   Create `centroid` layer with command-line: `points centroid`. Don't worry with properties, they are keep from polygons to points. Be Careful, automatic calculation of centroid is not always at the best position (e.g. point outside polygon). If so, export layer and edit it in QGIS.
++   Rename layer to `centroid`. `rename-layers centroid`
++   Export layer in geojson with mapshaper.
+
+### line
++   Import again in mapshaper your `poly` layer in geojson format.
++   Create the shared boundaries of 

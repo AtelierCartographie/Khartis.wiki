@@ -57,20 +57,38 @@ Most of the time there is alternative name or code of an official administrative
 Dictionary specification is simple. It's a json file, each object refer to a polygon and the first key is the standard identifier use in the geometry. All other key are optional and are here to better match user data.
 
 Example of France by department dictionary:
-`[
-	{
-		"ID": "FR101",
-		"Insee": "75",
-		"ISO 3166-2": "FR-75",
-		"Name": "Paris"
-	},
-	{
-		"ID": "FR102",
-		"Insee": "77",
-		"ISO 3166-2": "FR-77",
-		"Name": "Seine-et-Marne"
-	},
-        ...
-]`
-## config file (parameters and projection)
-(WIP)
+    `[
+	    {
+		    "ID": "FR101",
+		    "Insee": "75",
+		    "ISO 3166-2": "FR-75",
+		    "Name": "Paris"
+	    },
+	    {
+		    "ID": "FR102",
+		    "Insee": "77",
+		    "ISO 3166-2": "FR-77",
+		    "Name": "Seine-et-Marne"
+	    },
+            ...
+    ]`
+## config file (settings and projection)
+The last step is to complete the config file with settings of the new basemap. Which are: `id` an id basemap for translation, `sources` file directory of the topojson + projection settings, `dictionary` file directory of the json, `examples` (optional) sample data for users.
+
+Example of brazil states basemap config:
+```{
+        id: "brazil ufe 2015",
+        sources: [
+          {source: "BR-ufe-2015.json", projection: "d3.geoPolyconic()", transforms:{rotate: [54, 0]}, scale: 1, zoning: [[0, 0], [1, 1]]}
+        ],
+        dictionary: {
+          source: "BR-dico-UFE-2015.json",
+          identifier: "ID"
+        },
+        examples: [
+          {
+            id: "br_ufe-pop",
+            source: "br-ufe-pop-2010.csv"
+          },
+        ]
+      }`

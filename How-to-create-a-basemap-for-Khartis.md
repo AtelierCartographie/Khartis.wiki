@@ -76,7 +76,7 @@ Example of France by department dictionary:
 ## config file (settings and projection)
 The last step is to complete the config file with settings of the new basemap. Which are: `id` an id basemap for translation, `sources` file directory of the topojson + d3 (v4) projection settings, `dictionary` file directory of the json, `examples` (optional) sample data for users.
 
-Example of brazil states basemap config:
+Example of Brazil states basemap config:
 
     {
         id: "brazil ufe 2015",

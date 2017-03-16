@@ -36,6 +36,15 @@ Pour chaque fonds de carte disponible dans Khartis, un ou plusieurs jeux de donn
 
     * [csv](https://raw.githubusercontent.com/AtelierCartographie/Khartis/master/public/data/examples/05-sites-unesco-2015.csv)
 
+## Europe (pays, NUTS-2, NUTS-3)
+Source commune à tous les exemples : **Eurostat** [http://ec.europa.eu/eurostat](http://ec.europa.eu/eurostat)
+* Énergie renouvelable dans la consommation finale brute d'énergie (2005-2014), [csv](https://github.com/AtelierCartographie/Khartis/raw/master/public/data/examples/eu-country-energie.csv)
+* Achats effectués sur internet par des particuliers dans les 12 mois (2004-2016), [csv](https://github.com/AtelierCartographie/Khartis/raw/master/public/data/examples/eu-country-ecommerce.csv)
+* Heures moyennes travaillées par semaine (2015), [csv](https://github.com/AtelierCartographie/Khartis/raw/master/public/data/examples/eu-nuts2-travail.csv)
+* Superficie agricole utilisée (SAU) selon la taille des exploitations (2013), [csv](https://github.com/AtelierCartographie/Khartis/raw/master/public/data/examples/eu-nuts2-agriculture.csv)
+* Densité de population (2015), [csv](https://github.com/AtelierCartographie/Khartis/raw/master/public/data/examples/eu-nuts3-pop.csv)
+
+
 ## Brésil
 
 *  Population (2015) par États

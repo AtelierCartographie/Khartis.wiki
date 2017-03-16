@@ -15,7 +15,9 @@ Dans la version 1.0 de **Khartis**, 3 méthodes de discrétisations sont disponi
 >La carte sera équilibrée mais ne montrera pas les éventuelles asymétries de la série statistique.
 
 #### standardisation
->
+>Chaque classe est déterminée en fonction d'écart-type par rapport à la moyenne.   
+>Adapté dans le cas de distribution symétrique de la série statistique(en forme de courbe Gauss).
 
 #### Jenks
->
+>Méthode proche des seuils observés permettant de limiter les écarts à l'intérieur des classes et d'augmenter les écarts entres les classes.   
+>La carte suivra la distribution de la série statistique.

@@ -5,6 +5,9 @@ Khartis propose une série de fonds de carte à différentes échelles. Ils sont
 | Échelle    | Niveaux      | date | lien fond | lien dictionnaire |
 |:------------|:--------------|:------|:-----------|:-------------------|
 | Monde      | pays         | 2016 | [topojson](https://raw.githubusercontent.com/AtelierCartographie/Khartis/master/public/data/map/W-110m-2015-modified.json)  | [csv](https://raw.githubusercontent.com/AtelierCartographie/Khartis/master/public/data/dictionary/csv/World-dico-2016.csv)               |
+| Europe     | pays        | 2013 | [topojson](https://github.com/AtelierCartographie/Khartis/raw/master/public/data/map/EU-country.json)  | [csv](https://github.com/AtelierCartographie/Khartis/raw/master/public/data/dictionary/csv/EU-dico-COUNTRY-2013.csv)               |
+| Europe     | NUTS-2 | 2013 | [topojson](https://github.com/AtelierCartographie/Khartis/tree/master/public/data/map/EU-nuts-2)  | [csv](https://github.com/AtelierCartographie/Khartis/raw/master/public/data/dictionary/csv/EU-dico-NUTS-2-2013.csv)               |
+| Europe     | NUTS-3  | 2013 | [topojson](https://github.com/AtelierCartographie/Khartis/tree/master/public/data/map/EU-nuts-3)  | [csv](https://github.com/AtelierCartographie/Khartis/raw/master/public/data/dictionary/csv/EU-dico-NUTS-3-2013.csv)               |
 | Brésil     | États        | 2015 | [topojson](https://raw.githubusercontent.com/AtelierCartographie/Khartis/master/public/data/map/BR-ufe-2015.json)  | [csv](https://raw.githubusercontent.com/AtelierCartographie/Khartis/master/public/data/dictionary/csv/BR-dico-UFE-2015.csv)               |
 | Brésil     | microrégions | 2015 | [topojson](https://raw.githubusercontent.com/AtelierCartographie/Khartis/master/public/data/map/BR-mie-2015.json)  | [csv](https://raw.githubusercontent.com/AtelierCartographie/Khartis/master/public/data/dictionary/csv/BR-dico-MIE-2015.csv)               |
 | Brésil     | mésorégions  | 2015 | [topojson](https://raw.githubusercontent.com/AtelierCartographie/Khartis/master/public/data/map/BR-mee-2015.json)  | [csv](https://raw.githubusercontent.com/AtelierCartographie/Khartis/master/public/data/dictionary/csv/BR-dico-MEE-2015.csv)               |
@@ -34,6 +37,10 @@ Khartis propose une série de fonds de carte à différentes échelles. Ils sont
     * [la liste des membres des Nations Unies](http://www.un.org/en/member-states/) en plusieurs langues (anglais, arabe, chinois, espagnol, français, russe)
 
     * [la liste de la Banque mondiale](http://www.worldbank.org/en/country)
+
+### Europe
+
+* Fonds de carte et dictionnaires : [Eurostat - GISCO](http://ec.europa.eu/eurostat/fr/web/gisco) 
 
 ### Brésil
 

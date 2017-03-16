@@ -1,6 +1,6 @@
 > [Home](Home) ▸ **Projections**
 
-##À l’échelle du monde
+## À l’échelle du monde
 Khartis permet de choisir 9 projections parmi les plus utilisées. C’est un panorama représentatif de la variété des figurations de la Terre. Pour les distinguer et appréhender leurs différences une note (de 0 - pas bonne - à 3 - excellente -) est attribuée aux trois grandes propriétés de conservation possible : surface, distance, et angle.
 
 
@@ -18,7 +18,7 @@ Le tableau ci-dessous liste les projections avec leurs notes.
 | Plate carrée     | 1            | 3             | 1          | -                        | -                 |
 | Mercator         | 0            | 0             | 3          | Gérard Mercator          | 1569              |
 
-##À l’échelle nationale
+## À l’échelle nationale
 Khartis ne permet pas de changer de projection et propose une projection par défaut associée à chaque pays disponible. Le choix se base en partie sur les recommandations nationales.
 + Brésil : [projection polyconique](https://en.wikipedia.org/wiki/Polyconic_projection) centrée 54° Ouest
 + France : [projection conique conforme Lambert 93](https://fr.wikipedia.org/wiki/Projection_conique_conforme_de_Lambert) pour la métropole et projection Mercator pour les DOM

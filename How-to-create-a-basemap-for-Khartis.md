@@ -52,7 +52,7 @@ In the new topojson:
 If you need a [composite projection](https://bl.ocks.org/mbostock/5545680) to bring closer polygons geographically distant, each part have to be in a separate topojson file, e.g. Alaska, Hawaii, Puerto-Rico, main USA part.
 
 ## dictionary
-Most of the time there is alternative name or code of an official administrative area. Khartis takes account of these possibilities to ensure a more transparent user experience. For a complete explanation of what a basemap dicionary is, see [dictionnaire d'un fond de carte](https://github.com/AtelierCartographie/Khartis/wiki/D%C3%A9finitions#dictionnaire-dun-fond-de-carte) (*in french*).
+Most of the time there is alternative name or code of an official administrative area. Khartis takes account of these possibilities to ensure a more transparent user experience. For a complete explanation of what a basemap dicionary is, see [dictionnaire d'un fond de carte](D%C3%A9finitions#dictionnaire-dun-fond-de-carte) (*in french*).
 
 Dictionary specification is simple. It's a json file, each object refer to a polygon and the first key is the standard identifier use in the geometry. All other key are optional and are here to better match user data.
 

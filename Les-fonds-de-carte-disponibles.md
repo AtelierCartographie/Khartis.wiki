@@ -1,6 +1,6 @@
 > [Home](Home) ▸ **Fonds de carte**   
 
-Khartis propose une série de fonds de carte à différentes échelles. Ils sont listés dans le tableau ci-dessous et téléchargeable au format topojson. Le [dictionnaire](/AtelierCartographie/Khartis/wiki/Définitions#dictionnaire-dun-fond-de-carte) qui fait le lien avec le fonds de carte est lui aussi accessible et permet de vérifier les noms ou codes qui sont automatiquement reconnus par Khartis.
+Khartis propose une série de fonds de carte à différentes échelles. Ils sont listés dans le tableau ci-dessous et téléchargeable au format topojson. Le [dictionnaire](Définitions#dictionnaire-dun-fond-de-carte) qui fait le lien avec le fonds de carte est lui aussi accessible et permet de vérifier les noms ou codes qui sont automatiquement reconnus par Khartis.
 
 | Échelle    | Niveaux      | date | lien fond | lien dictionnaire |
 |:------------|:--------------|:------|:-----------|:-------------------|

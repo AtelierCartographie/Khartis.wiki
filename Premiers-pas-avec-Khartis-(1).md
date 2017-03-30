@@ -22,13 +22,13 @@ Nous avons téléchargé les données au format csv depuis le site de la [Banque
 Les données sont à l’échelle des pays du monde alors nous choisissons ‘Monde > pays (2016)’
 ![choix du fond de carte](/AtelierCartographie/Khartis/blob/master/public/assets/images/wiki/select-basemap.gif)
 
-Une fois sélectionné, une vignette du fond de carte s’affiche accompagné d’un aperçu du [dictionnaire](/AtelierCartographie/Khartis/wiki/D%C3%A9finitions#dictionnaire-dun-fond-de-carte)
+Une fois sélectionné, une vignette du fond de carte s’affiche accompagné d’un aperçu du [dictionnaire](D%C3%A9finitions#dictionnaire-dun-fond-de-carte)
 
 ## Importer les données
 
 Dans Khartis il existe trois manières de charger des données :
 
-* cliquer sur ‘Importer’ et sélectionner le [fichier csv](/AtelierCartographie/Khartis/wiki/D%C3%A9finitions#fichier-csv) là où il est rangé
+* cliquer sur ‘Importer’ et sélectionner le [fichier csv](D%C3%A9finitions#fichier-csv) là où il est rangé
 
 * glisser le fichier csv depuis son dossier directement dans le cadre
 
@@ -118,7 +118,7 @@ Khartis propose trois formats d’export :
 
 * [png](https://fr.wikipedia.org/wiki/Portable_Network_Graphics) : format image. Adapté si on ne souhaite pas retoucher la carte.
 
-* [svg](/AtelierCartographie/Khartis/wiki/D%C3%A9finitions#fichier-svg) : format vectoriel. Adapté si on souhaite continuer à travailler la carte dans un logiciel de dessin.
+* [svg](D%C3%A9finitions#fichier-svg) : format vectoriel. Adapté si on souhaite continuer à travailler la carte dans un logiciel de dessin.
 
 * svg (optimisé illustrator) : meilleure compatibilité avec le logiciel Adobe Illustrator
 

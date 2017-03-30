@@ -21,6 +21,7 @@ Le tableau ci-dessous liste les projections avec leurs notes.
 
 ## À l’échelle nationale
 Khartis ne permet pas de changer de projection et propose une projection par défaut associée à chaque pays disponible. Le choix se base en partie sur les recommandations nationales.
+
 + Europe : [projection azimuthale équivalente de Lambert](https://fr.wikipedia.org/wiki/Projection_azimutale_%C3%A9quivalente_de_Lambert) centrée 10° Est et 52° Nord pour la partie continentale et projection Mercator pour les régions ultrapériphériques
 + Brésil : [projection polyconique](https://en.wikipedia.org/wiki/Polyconic_projection) centrée 54° Ouest
 + France : [projection conique conforme Lambert 93](https://fr.wikipedia.org/wiki/Projection_conique_conforme_de_Lambert) pour la métropole et projection Mercator pour les DOM

@@ -14,6 +14,7 @@ Khartis propose une série de fonds de carte à différentes échelles. Ils sont
 | France     | département  | 2016 | [topojson](https://github.com/AtelierCartographie/Khartis/tree/master/public/data/map/FR-dpt-2016)  | [csv](https://raw.githubusercontent.com/AtelierCartographie/Khartis/master/public/data/dictionary/csv/FR-dico-DPT-2016.csv)               |
 | France     | régions      | 2015 | [topojson](https://github.com/AtelierCartographie/Khartis/tree/master/public/data/map/FR-reg-2015)  | [csv](https://raw.githubusercontent.com/AtelierCartographie/Khartis/master/public/data/dictionary/csv/FR-dico-REG-2015.csv)               |
 | France     | régions      | 2016 | [topojson](https://github.com/AtelierCartographie/Khartis/tree/master/public/data/map/FR-reg-2016)  | [csv](https://raw.githubusercontent.com/AtelierCartographie/Khartis/master/public/data/dictionary/csv/FR-dico-REG-2016.csv)               |
+| France     | circonscriptions législatives      | 2017 | [topojson](https://github.com/AtelierCartographie/Khartis/tree/master/public/data/map/FR-circ-2017)  | [csv](https://raw.githubusercontent.com/AtelierCartographie/Khartis/master/public/data/dictionary/csv/FR-dico-circ-2017.csv)               |
 | Espagne    | provinces    | 2015 | [topojson](https://github.com/AtelierCartographie/Khartis/tree/master/public/data/map/ES-prov-2015)  | [csv](https://raw.githubusercontent.com/AtelierCartographie/Khartis/master/public/data/dictionary/csv/ES-dico-PROV-2015.csv)               |
 | Espagne    | communautés  | 2015 | [topojson](https://github.com/AtelierCartographie/Khartis/tree/master/public/data/map/ES-auto-2015)  | [csv](https://raw.githubusercontent.com/AtelierCartographie/Khartis/master/public/data/dictionary/csv/ES-dico-AUTO-2015.csv)               |
 | États-Unis | États        | 2015 | [topojson](https://github.com/AtelierCartographie/Khartis/tree/master/public/data/map/US-state-2015)  | [csv](https://raw.githubusercontent.com/AtelierCartographie/Khartis/master/public/data/dictionary/csv/US-dico-ST-2015.csv)               |
@@ -57,6 +58,9 @@ Khartis propose une série de fonds de carte à différentes échelles. Ils sont
     * [Régions 2014](https://www.data.gouv.fr/fr/datasets/contours-des-regions-francaises-sur-openstreetmap/)
 
 * Dictionnaire : [Wikipédia - Codes géographiques de la France](https://fr.wikipedia.org/wiki/Codes_g%C3%A9ographiques_de_la_France)
+
+* [Circonscriptions législatives 2017 depuis toxicode.fr](http://www.toxicode.fr/circonscriptions)
+
 
 ### Espagne
 

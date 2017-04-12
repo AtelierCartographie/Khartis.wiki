@@ -73,6 +73,11 @@ Source commune à tous les exemples : **Eurostat** [http://ec.europa.eu/eurostat
 
     * csv : [département](https://raw.githubusercontent.com/AtelierCartographie/Khartis/master/public/data/examples/fr-dpt-pauvrete-2013.csv), [région 2015](https://raw.githubusercontent.com/AtelierCartographie/Khartis/master/public/data/examples/fr-reg2015-pauvrete-2013.csv), [région 2016](https://raw.githubusercontent.com/AtelierCartographie/Khartis/master/public/data/examples/fr-reg2016-pauvrete-2013.csv)
 
+* Élection présidentielle, 1er et 2nd tour (2012)
+    * source : Ministère de l'Intérieur 
+    * web : [www.data.gouv.fr](https://www.data.gouv.fr/fr/datasets/election-presidentielle-2012-resultats-572124/)
+    * csv : [1er tour](https://raw.githubusercontent.com/AtelierCartographie/Khartis/master/public/data/examples/fr-pres-2012-t1.csv), [2nd tour](https://raw.githubusercontent.com/AtelierCartographie/Khartis/master/public/data/examples/fr-pres-2012-t2.csv)
+
 ## Espagne
 
 * Population (2000-2015) par provinces et communautés autonomes
